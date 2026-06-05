@@ -2,7 +2,6 @@
 # Write a for loop that prints each item in fruits
 # Use break to stop the loop when the item is "banana"
 
-
 # Create the fruits list
 fruits = ["apple", "banana", "cherry"]
 
